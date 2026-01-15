@@ -11,7 +11,7 @@ API para integração com o WhatsApp Business API da Meta.
 
 ## Instalação
 
-### Via Instalador Atendechat
+### Via Instalador ZapConverse
 
 A API Oficial será instalada automaticamente se você selecionar "Sim" durante a instalação.
 
@@ -55,4 +55,4 @@ api_oficial/
 
 ## Licença
 
-Proprietário - Atendechat
+Proprietário - ZapConverse

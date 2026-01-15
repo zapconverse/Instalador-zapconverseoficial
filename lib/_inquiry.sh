@@ -190,14 +190,14 @@ software_dominio() {
 inquiry_options() {
   
   print_banner
-  printf "${WHITE} 💻 Bem vindo(a) ao Gerenciador Atendechat, Selecione abaixo a proxima ação!${GRAY_LIGHT}"
+  printf "${WHITE} 💻 Bem vindo(a) ao Gerenciador ZapConverse, Selecione abaixo a proxima ação!${GRAY_LIGHT}"
   printf "\n\n"
-  printf "   [0] Instalar Atendechat\n"
-  printf "   [1] Atualizar Atendechat\n"
-  printf "   [2] Deletar Atendechat\n"
-  printf "   [3] Bloquear Atendechat\n"
-  printf "   [4] Desbloquear Atendechat\n"
-  printf "   [5] Alter. dominio Atendechat\n"
+  printf "   [0] Instalar ZapConverse\n"
+  printf "   [1] Atualizar ZapConverse\n"
+  printf "   [2] Deletar ZapConverse\n"
+  printf "   [3] Bloquear ZapConverse\n"
+  printf "   [4] Desbloquear ZapConverse\n"
+  printf "   [5] Alter. dominio ZapConverse\n"
   printf "\n"
   read -p "> " option
 
