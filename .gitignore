@@ -1,0 +1,11 @@
+# Arquivo de configuração com senhas
+config
+
+# Arquivos do sistema
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
